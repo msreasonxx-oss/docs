@@ -1,4 +1,5 @@
 import { AppProps } from "next/app";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { usePostHog } from "../hooks/use-posthog";
 import { Page } from "../layouts/page";
 import "../styles/globals.css";
@@ -23,6 +24,7 @@ const MyApp = ({ Component, pageProps }: AppProps) => {
       <Page>
         <Component {...pageProps} />
       </Page>
+      <SpeedInsights />
     </ThemeProvider>
   );
 };
